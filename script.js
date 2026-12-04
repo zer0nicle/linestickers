@@ -112,6 +112,42 @@
         { id: "o40", img: "Created/03/40_tearful_thumbs_up.png", label: { ja: "涙のサムズアップ", en: "Tearful thumbs up" } },
       ],
     },
+    megane: {
+      banner: "Created/04/main.png",
+      tab: "Created/04/tab.png",
+      titleKey: "stickers.set.megane",
+      descKey: "stickers.set.megane.desc",
+      storeUrl: {
+        ja: "https://store.line.me/stickershop/product/38356068/ja",
+        en: "https://store.line.me/stickershop/product/38356068/en",
+      },
+      stickers: [
+        { id: "m01", img: "Created/04/01_cold_shivering.png", label: { ja: "さむい…", en: "Brr..." } },
+        { id: "m02", img: "Created/04/02_warm_coffee.png", label: { ja: "温かいコーヒー", en: "Warm coffee" } },
+        { id: "m03", img: "Created/04/03_foggy_glasses.png", label: { ja: "メガネが曇った", en: "Foggy glasses" } },
+        { id: "m04", img: "Created/04/04_kotatsu_relax.png", label: { ja: "こたつ最高", en: "Kotatsu time" } },
+        { id: "m05", img: "Created/04/05_bundled_up.png", label: { ja: "もこもこ", en: "Bundled up" } },
+        { id: "m06", img: "Created/04/06_snow_joy.png", label: { ja: "雪だ！", en: "It's snowing!" } },
+        { id: "m07", img: "Created/04/07_hugging_heater.png", label: { ja: "ストーブにぎゅっ", en: "Hugging the heater" } },
+        { id: "m08", img: "Created/04/08_good_morning_frost.png", label: { ja: "おはよう", en: "Frosty morning" } },
+        { id: "m09", img: "Created/04/09_eating_nabe.png", label: { ja: "鍋うまい", en: "Hot pot" } },
+        { id: "m10", img: "Created/04/10_snowman_making.png", label: { ja: "雪だるま", en: "Snowman" } },
+        { id: "m11", img: "Created/04/11_refuse_to_get_up.png", label: { ja: "起きたくない", en: "Not getting up" } },
+        { id: "m12", img: "Created/04/12_heat_pack_thank_you.png", label: { ja: "カイロありがとう", en: "Thanks, heat pack" } },
+        { id: "m13", img: "Created/04/13_chilled_hands.png", label: { ja: "手がかじかむ", en: "Chilled hands" } },
+        { id: "m14", img: "Created/04/14_waiting_in_snow.png", label: { ja: "雪の中で待つ", en: "Waiting in the snow" } },
+        { id: "m15", img: "Created/04/15_sweet_potato.png", label: { ja: "焼き芋", en: "Sweet potato" } },
+        { id: "m16", img: "Created/04/16_sneeze_cold.png", label: { ja: "くしゃみ", en: "Achoo" } },
+        { id: "m17", img: "Created/04/17_working_cold.png", label: { ja: "寒いけど仕事", en: "Working in the cold" } },
+        { id: "m18", img: "Created/04/18_hot_soup_sip.png", label: { ja: "あつあつスープ", en: "Hot soup" } },
+        { id: "m19", img: "Created/04/19_winter_night_goodnight.png", label: { ja: "おやすみ", en: "Winter goodnight" } },
+        { id: "m20", img: "Created/04/20_white_breath.png", label: { ja: "白い息", en: "White breath" } },
+        { id: "m21", img: "Created/04/21_slipping_on_ice.png", label: { ja: "滑った！", en: "Slipped!" } },
+        { id: "m22", img: "Created/04/22_pocket_hands_walk.png", label: { ja: "ポケットに手", en: "Hands in pockets" } },
+        { id: "m23", img: "Created/04/23_winter_ready_ok.png", label: { ja: "冬もOK", en: "Winter ready" } },
+        { id: "m24", img: "Created/04/24_warm_caring_regards.png", label: { ja: "あったかくしてね", en: "Stay warm" } },
+      ],
+    },
   };
 
   const I18N = {
@@ -122,9 +158,9 @@
       "nav.contact": "お仕事依頼",
       "nav.cta": "ストアへ",
       "hero.brand": "ゼロニクルスタジオ",
-      "hero.title": "言えない本音を、スタンプで一発。",
+      "hero.title": "冬のあるあるを、スタンプで一発。",
       "hero.lead":
-        "怒りも涙も、ムキーッも。<br>ゼロニクルの感情スタンプをトーク画面で試してから、LINE STOREで手に入れよう。",
+        "さむい、あったかい、メガネが曇る。<br>さわやか眼鏡くんをトーク画面で試してから、LINE STOREで手に入れよう。",
       "hero.cta": "LINE STOREで見る",
       "hero.secondary": "スタンプを試す",
       "stickers.title": "スタンプを試してみよう",
@@ -136,13 +172,15 @@
       "stickers.set.burnout.desc": "デスクに張り付く、現代の疲弊戦士。",
       "stickers.set.oyaji": "ぶち切れおじさん",
       "stickers.set.oyaji.desc": "湯気も涙も一級品。感情爆発系おじさん。",
+      "stickers.set.megane": "さわやか眼鏡くん",
+      "stickers.set.megane.desc": "冬のあるあるをほっこり届ける、ちょっと不器用なメガネ男子。",
       "stickers.buy": "購入する（LINE STOREへ）",
       "chat.name": "友だち",
       "chat.status": "プレビュー中",
       "chat.clear": "クリア",
       "chat.hint": "スタンプをタップして送信",
       "chat.empty": "スタンプを選ぶと\nここに表示されます",
-      "chat.welcome": "ムキーッ！送ってみろ！",
+      "chat.welcome": "あったかくしてね！",
       "creator.title": "クリエイターについて",
       "creator.desc": "ゼロニクルスタジオのこと、キャラクターのこと。",
       "creator.name": "ゼロニクル",
@@ -152,7 +190,7 @@
         "チャットでうまく言えない怒り、疲れ、涙。そんな本音を、ひと押しで届けたい。<br>ゼロニクルスタジオは、感情を誇張して笑いに変えるスタンプをつくっています。",
       "creator.bgTitle": "制作背景",
       "creator.bg":
-        "日常の「ムキーッ」から生まれた侍ガエルを皮切りに、燃え尽きサラリーマン、ぶち切れおじさんへとキャラクターを広げてきました。<br>見て笑えて、送って気持ちが晴れる。そんなスタンプを目指しています。",
+        "日常の「ムキーッ」から生まれた侍ガエルを皮切りに、燃え尽きサラリーマン、ぶち切れおじさん、そして冬の日常を届けるさわやか眼鏡くんへとキャラクターを広げてきました。<br>見て笑えて、送って気持ちが晴れる。そんなスタンプを目指しています。",
       "chardex.title": "キャラクター図鑑",
       "chardex.c1.name": "侍ガエル",
       "chardex.c1.desc":
@@ -163,6 +201,9 @@
       "chardex.c3.name": "ぶち切れおじさん",
       "chardex.c3.desc":
         "耳から湯気、目から滝。怒りのボルテージも涙の量も一級品。",
+      "chardex.c4.name": "さわやか眼鏡くん",
+      "chardex.c4.desc":
+        "寒がりで不器用。こたつとカイロと温かい一杯が味方。",
       "sns.title": "フォローしてね",
       "sns.desc": "新作スタンプや制作裏話を発信中",
       "sns.x": "X でフォロー",
@@ -176,12 +217,12 @@
       "contact.submit": "送信する",
       "contact.or": "または",
       "share.title": "友だちにも教えよう",
-      "share.desc": "このページをシェアして、ムキーッを広げてください。",
+      "share.desc": "このページをシェアして、冬のほっこりを広げてください。",
       "share.x": "Xでシェアする",
       "share.copy": "リンクをコピー",
       "share.copied": "コピーしました",
       "share.tweet":
-        "言えない本音をスタンプで一発！ゼロニクルスタジオのLINEスタンプ公式サイト。トーク画面で試せます。",
+        "冬のあるあるをスタンプで一発！さわやか眼鏡くんのLINEスタンプ。トーク画面で試せます。",
       "footer.copy": "© 2026 zeronicle",
       "footer.note": "本サイトはLINEスタンプのプロモーション用ポートフォリオです。",
       "contact.mailSubject": "【ゼロニクルスタジオ】お仕事のご相談",
@@ -194,9 +235,9 @@
       "nav.contact": "Work with us",
       "nav.cta": "Store",
       "hero.brand": "Zeronicle Studio",
-      "hero.title": "Say the unsayable — in one tap.",
+      "hero.title": "Winter moments, in one tap.",
       "hero.lead":
-        "Rage, tears, and full-on Mukii. Preview Zeronicle’s emotion stickers in chat, then grab them on LINE STORE.",
+        "Shivers, warmth, and foggy glasses.<br>Preview Sawayaka Glasses Guy in chat, then grab the pack on LINE STORE.",
       "hero.cta": "View on LINE STORE",
       "hero.secondary": "Try stickers",
       "stickers.title": "Try the stickers",
@@ -208,13 +249,15 @@
       "stickers.set.burnout.desc": "Desk-bound, drained, and quietly boiling.",
       "stickers.set.oyaji": "Rage Uncle",
       "stickers.set.oyaji.desc": "Steam from the ears, rivers from the eyes.",
+      "stickers.set.megane": "Sawayaka Glasses Guy",
+      "stickers.set.megane.desc": "A slightly clumsy glasses guy, full of cozy winter moments.",
       "stickers.buy": "Buy on LINE STORE",
       "chat.name": "Friend",
       "chat.status": "Preview",
       "chat.clear": "Clear",
       "chat.hint": "Tap a sticker to send",
       "chat.empty": "Pick a sticker\nto preview it here",
-      "chat.welcome": "Send me a Mukii!",
+      "chat.welcome": "Stay warm!",
       "creator.title": "About the creator",
       "creator.desc": "Zeronicle Studio and the characters behind the stickers.",
       "creator.name": "zeronicle",
@@ -224,7 +267,7 @@
         "Anger, exhaustion, tears — feelings that are hard to type. Zeronicle Studio turns those oversized emotions into stickers you can laugh with and send in one tap.",
       "creator.bgTitle": "How it started",
       "creator.bg":
-        "It began with Samurai Frog — born from everyday “Mukii” moments — then grew into Burnout Guy and Rage Uncle. Funny to look at, satisfying to send.",
+        "It began with Samurai Frog — born from everyday “Mukii” moments — then grew into Burnout Guy, Rage Uncle, and Sawayaka Glasses Guy, who brings cozy winter days. Funny to look at, satisfying to send.",
       "chardex.title": "Character guide",
       "chardex.c1.name": "Samurai Frog",
       "chardex.c1.desc":
@@ -235,6 +278,9 @@
       "chardex.c3.name": "Rage Uncle",
       "chardex.c3.desc":
         "Steam from the ears, tears like waterfalls. Peak emotion voltage.",
+      "chardex.c4.name": "Sawayaka Glasses Guy",
+      "chardex.c4.desc":
+        "A bit clumsy in the cold. Kotatsu, heat packs, and a warm cup are his allies.",
       "sns.title": "Follow along",
       "sns.desc": "New packs, process notes, and behind-the-scenes",
       "sns.x": "Follow on X",
@@ -248,12 +294,12 @@
       "contact.submit": "Send",
       "contact.or": "or",
       "share.title": "Share with friends",
-      "share.desc": "Spread a little Mukii.",
+      "share.desc": "Share a little winter warmth.",
       "share.x": "Share on X",
       "share.copy": "Copy link",
       "share.copied": "Link copied",
       "share.tweet":
-        "Say the unsayable in one tap — Zeronicle Studio LINE stickers. Try them in the chat preview!",
+        "Winter moments in one tap — Sawayaka Glasses Guy on LINE. Try them in the chat preview!",
       "footer.copy": "© 2026 zeronicle",
       "footer.note": "A promotional portfolio site for LINE stickers.",
       "contact.mailSubject": "[Zeronicle Studio] Work inquiry",
@@ -262,7 +308,7 @@
   };
 
   let lang = localStorage.getItem("zeronicle-lang") || "ja";
-  let activeSet = "samurai";
+  let activeSet = "megane";
   let chatInitialized = false;
 
   const stickerGrid = document.getElementById("sticker-grid");
@@ -322,8 +368,8 @@
   function syncHeroStoreUrl() {
     const heroCta = document.querySelector(".hero-actions .cta-primary");
     if (!heroCta) return;
-    // 差し替え: ヒーローCTA = 代表セット（侍ガエル）
-    const urls = STICKER_SETS.samurai.storeUrl;
+    // ヒーローCTA = 代表セット（さわやか眼鏡くん）
+    const urls = STICKER_SETS.megane.storeUrl;
     heroCta.href = urls[lang] || urls.ja;
   }
 
@@ -556,7 +602,7 @@
   if (contactForm) contactForm.addEventListener("submit", handleContactSubmit);
 
   applyI18n();
-  setActiveSet("samurai");
+  setActiveSet("megane");
   resetChat(true);
   setupReveal();
 })();
