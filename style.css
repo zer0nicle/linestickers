@@ -121,6 +121,18 @@ body {
   width: 100%;
 }
 
+.cta-primary.is-soon,
+.cta-primary.is-soon:hover,
+.cta-primary.is-soon:active {
+  background: var(--paper-100);
+  color: var(--ink-muted);
+  box-shadow: none;
+  cursor: default;
+  transform: none;
+  pointer-events: none;
+  border: 1.5px solid rgba(26, 26, 26, 0.12);
+}
+
 .cta-secondary {
   display: inline-flex;
   align-items: center;
@@ -368,6 +380,19 @@ body {
   border-color: var(--flame);
   background: var(--flame-soft);
   color: var(--ink);
+}
+
+.set-tab-badge {
+  flex-shrink: 0;
+  padding: 0.12rem 0.4rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .set-banner {

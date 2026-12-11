@@ -10,9 +10,54 @@
 
   /* =========================================================
      スタンプセット（Created フォルダ実画像）
-     storeUrl は公開後に LINE STORE のURLへ差し替え
+     comingSoon のセットは storeUrl を持たない。
+     発売後は comingSoon を外し、storeUrl を足す。
      ========================================================= */
+  const FEATURED_SET_ID = "fuyu";
+
   const STICKER_SETS = {
+    fuyu: {
+      comingSoon: true,
+      banner: "Created/05/main.png",
+      tab: "Created/05/tab.png",
+      titleKey: "stickers.set.fuyu",
+      descKey: "stickers.set.fuyu.desc",
+      welcomeKey: "chat.welcome.fuyu",
+      stickers: [
+        { id: "f01", img: "Created/05/01_snowboard_invite.png", label: { ja: "いこうぜ", en: "Let's go" } },
+        { id: "f02", img: "Created/05/02_kotatsu_mikan.png", label: { ja: "こたつみかん", en: "Kotatsu mikan" } },
+        { id: "f03", img: "Created/05/02_nabe_party.png", label: { ja: "鍋だ！", en: "Hot pot!" } },
+        { id: "f04", img: "Created/05/03_gaming_night.png", label: { ja: "ゲーム中", en: "Gaming" } },
+        { id: "f05", img: "Created/05/03_onsen_relax.png", label: { ja: "温泉いこ", en: "Off to the onsen" } },
+        { id: "f06", img: "Created/05/05_snowball_fight.png", label: { ja: "雪合戦", en: "Snowball fight" } },
+        { id: "f07", img: "Created/05/06_cheers_party.png", label: { ja: "かんぱい", en: "Cheers" } },
+        { id: "f08", img: "Created/05/06_ski_pose.png", label: { ja: "スキーOK", en: "Ski ready" } },
+        { id: "f09", img: "Created/05/07_eating_nabe.png", label: { ja: "鍋うまい", en: "Hot pot's good" } },
+        { id: "f10", img: "Created/05/07_illuminations.png", label: { ja: "おいで", en: "Come here" } },
+        { id: "f11", img: "Created/05/08_hot_ramen.png", label: { ja: "ラーメン", en: "Ramen" } },
+        { id: "f12", img: "Created/05/09_ice_skating.png", label: { ja: "スケート", en: "Ice skating" } },
+        { id: "f13", img: "Created/05/10_sledding_fun.png", label: { ja: "ひゃー！", en: "Wheee!" } },
+        { id: "f14", img: "Created/05/11_winter_camping.png", label: { ja: "焚き火", en: "Campfire" } },
+        { id: "f15", img: "Created/05/12_hot_coffee.png", label: { ja: "ホットコーヒー", en: "Hot coffee" } },
+        { id: "f16", img: "Created/05/14_hot_sake.png", label: { ja: "熱燗", en: "Hot sake" } },
+        { id: "f17", img: "Created/05/15_giant_snowman.png", label: { ja: "雪だるま", en: "Snowman" } },
+        { id: "f18", img: "Created/05/16_hot_nikuman.png", label: { ja: "肉まん", en: "Nikuman" } },
+        { id: "f19", img: "Created/05/17_freezing_cold.png", label: { ja: "さむい…", en: "Freezing" } },
+        { id: "f20", img: "Created/05/18_smug_invitation.png", label: { ja: "えれがんと", en: "Elegant" } },
+        { id: "f21", img: "Created/05/20_stargazing.png", label: { ja: "星だ！", en: "A star!" } },
+        { id: "f22", img: "Created/05/21_ice_fishing.png", label: { ja: "釣れた！", en: "Got one!" } },
+        { id: "f23", img: "Created/05/22_ok_thumbsup.png", label: { ja: "いいね", en: "Nice!" } },
+        { id: "f24", img: "Created/05/23_waiting_in_snow.png", label: { ja: "まだかな", en: "Still waiting" } },
+        { id: "f25", img: "Created/05/28_blanket_burrito.png", label: { ja: "毛布ぐるぐる", en: "Blanket burrito" } },
+        { id: "f26", img: "Created/05/29_goggles_down.png", label: { ja: "ゴーグル", en: "Goggles down" } },
+        { id: "f27", img: "Created/05/31_sneaking_out.png", label: { ja: "こっそり", en: "Sneaking out" } },
+        { id: "f28", img: "Created/05/32_snow_angel.png", label: { ja: "うぇーい", en: "Woohoo" } },
+        { id: "f29", img: "Created/05/33_hot_chocolate_marshmallow.png", label: { ja: "マシュマロココア", en: "Hot cocoa" } },
+        { id: "f30", img: "Created/05/34_winter_shopping.png", label: { ja: "ニット帽", en: "New beanie" } },
+        { id: "f31", img: "Created/05/35_looking_at_watch.png", label: { ja: "何時だ", en: "What time?" } },
+        { id: "f32", img: "Created/05/40_lets_go_cool_pose.png", label: { ja: "ばきゅん", en: "Ba-kyun" } },
+      ],
+    },
     samurai: {
       banner: "Created/01/main.png",
       tab: "Created/01/tab-16-muki.png",
@@ -158,9 +203,9 @@
       "nav.contact": "お仕事依頼",
       "nav.cta": "ストアへ",
       "hero.brand": "ゼロニクルスタジオ",
-      "hero.title": "冬のあるあるを、スタンプで一発。",
+      "hero.title": "雪も、こたつも、鍋も。ぜんぶ楽しむ冬。",
       "hero.lead":
-        "さむい、あったかい、メガネが曇る。<br>さわやか眼鏡くんをトーク画面で試してから、LINE STOREで手に入れよう。",
+        "申請中の新作を、トーク画面で先に試せます。<br>発売まで、今しばらくお待ちください。",
       "hero.cta": "LINE STOREで見る",
       "hero.secondary": "スタンプを試す",
       "stickers.title": "スタンプを試してみよう",
@@ -174,13 +219,19 @@
       "stickers.set.oyaji.desc": "湯気も涙も一級品。感情爆発系おじさん。",
       "stickers.set.megane": "さわやか眼鏡くん",
       "stickers.set.megane.desc": "冬のあるあるをほっこり届ける、ちょっと不器用なメガネ男子。",
+      "stickers.set.fuyu": "冬を満喫!雪もこたつも鍋もぜんぶ楽しむ男",
+      "stickers.set.fuyu.short": "冬満喫する男",
+      "stickers.set.fuyu.desc": "雪もこたつも鍋も。冬を全力で楽しむ男。ただいま申請中。",
       "stickers.buy": "購入する（LINE STOREへ）",
+      "stickers.comingSoon": "申請中（Coming Soon）",
+      "stickers.soonBadge": "申請中",
       "chat.name": "友だち",
       "chat.status": "プレビュー中",
       "chat.clear": "クリア",
       "chat.hint": "スタンプをタップして送信",
       "chat.empty": "スタンプを選ぶと\nここに表示されます",
       "chat.welcome": "あったかくしてね！",
+      "chat.welcome.fuyu": "いこうぜ！",
       "creator.title": "クリエイターについて",
       "creator.desc": "ゼロニクルスタジオのこと、キャラクターのこと。",
       "creator.name": "ゼロニクル",
@@ -190,7 +241,7 @@
         "チャットでうまく言えない怒り、疲れ、涙。そんな本音を、ひと押しで届けたい。<br>ゼロニクルスタジオは、感情を誇張して笑いに変えるスタンプをつくっています。",
       "creator.bgTitle": "制作背景",
       "creator.bg":
-        "日常の「ムキーッ」から生まれた侍ガエルを皮切りに、燃え尽きサラリーマン、ぶち切れおじさん、そして冬の日常を届けるさわやか眼鏡くんへとキャラクターを広げてきました。<br>見て笑えて、送って気持ちが晴れる。そんなスタンプを目指しています。",
+        "日常の「ムキーッ」から生まれた侍ガエルを皮切りに、燃え尽きサラリーマン、ぶち切れおじさん、冬の日常を届けるさわやか眼鏡くん、そして申請中の「冬を満喫!雪もこたつも鍋もぜんぶ楽しむ男」へとキャラクターを広げてきました。<br>見て笑えて、送って気持ちが晴れる。そんなスタンプを目指しています。",
       "chardex.title": "キャラクター図鑑",
       "chardex.c1.name": "侍ガエル",
       "chardex.c1.desc":
@@ -204,6 +255,8 @@
       "chardex.c4.name": "さわやか眼鏡くん",
       "chardex.c4.desc":
         "寒がりで不器用。こたつとカイロと温かい一杯が味方。",
+      "chardex.c5.name": "冬を満喫!雪もこたつも鍋もぜんぶ楽しむ男",
+      "chardex.c5.desc": "雪もこたつも鍋も。冬を全力で味わう男。ただいま申請中。",
       "sns.title": "フォローしてね",
       "sns.desc": "新作スタンプや制作裏話を発信中",
       "sns.x": "X でフォロー",
@@ -217,12 +270,12 @@
       "contact.submit": "送信する",
       "contact.or": "または",
       "share.title": "友だちにも教えよう",
-      "share.desc": "このページをシェアして、冬のほっこりを広げてください。",
+      "share.desc": "このページをシェアして、冬を満喫する新作を広げてください。",
       "share.x": "Xでシェアする",
       "share.copy": "リンクをコピー",
       "share.copied": "コピーしました",
       "share.tweet":
-        "冬のあるあるをスタンプで一発！さわやか眼鏡くんのLINEスタンプ。トーク画面で試せます。",
+        "雪もこたつも鍋もぜんぶ楽しむ男。申請中の新作をトーク画面で試せます。",
       "footer.copy": "© 2026 zeronicle",
       "footer.note": "本サイトはLINEスタンプのプロモーション用ポートフォリオです。",
       "contact.mailSubject": "【ゼロニクルスタジオ】お仕事のご相談",
@@ -235,9 +288,9 @@
       "nav.contact": "Work with us",
       "nav.cta": "Store",
       "hero.brand": "Zeronicle Studio",
-      "hero.title": "Winter moments, in one tap.",
+      "hero.title": "Snow, kotatsu, and hot pot — enjoy all of winter.",
       "hero.lead":
-        "Shivers, warmth, and foggy glasses.<br>Preview Sawayaka Glasses Guy in chat, then grab the pack on LINE STORE.",
+        "This pack is still in review.<br>Try it in the chat preview — on sale soon.",
       "hero.cta": "View on LINE STORE",
       "hero.secondary": "Try stickers",
       "stickers.title": "Try the stickers",
@@ -251,13 +304,19 @@
       "stickers.set.oyaji.desc": "Steam from the ears, rivers from the eyes.",
       "stickers.set.megane": "Sawayaka Glasses Guy",
       "stickers.set.megane.desc": "A slightly clumsy glasses guy, full of cozy winter moments.",
+      "stickers.set.fuyu": "The Guy Who Enjoys All of Winter",
+      "stickers.set.fuyu.short": "All-In Winter Guy",
+      "stickers.set.fuyu.desc": "Snow, a kotatsu, and hot pot. A guy who enjoys every bit of winter. Coming soon.",
       "stickers.buy": "Buy on LINE STORE",
+      "stickers.comingSoon": "Coming Soon",
+      "stickers.soonBadge": "SOON",
       "chat.name": "Friend",
       "chat.status": "Preview",
       "chat.clear": "Clear",
       "chat.hint": "Tap a sticker to send",
       "chat.empty": "Pick a sticker\nto preview it here",
       "chat.welcome": "Stay warm!",
+      "chat.welcome.fuyu": "Let's go!",
       "creator.title": "About the creator",
       "creator.desc": "Zeronicle Studio and the characters behind the stickers.",
       "creator.name": "zeronicle",
@@ -267,7 +326,7 @@
         "Anger, exhaustion, tears — feelings that are hard to type. Zeronicle Studio turns those oversized emotions into stickers you can laugh with and send in one tap.",
       "creator.bgTitle": "How it started",
       "creator.bg":
-        "It began with Samurai Frog — born from everyday “Mukii” moments — then grew into Burnout Guy, Rage Uncle, and Sawayaka Glasses Guy, who brings cozy winter days. Funny to look at, satisfying to send.",
+        "It began with Samurai Frog — born from everyday “Mukii” moments — then grew into Burnout Guy, Rage Uncle, Sawayaka Glasses Guy, and the guy who enjoys all of winter (coming soon). Funny to look at, satisfying to send.",
       "chardex.title": "Character guide",
       "chardex.c1.name": "Samurai Frog",
       "chardex.c1.desc":
@@ -281,6 +340,9 @@
       "chardex.c4.name": "Sawayaka Glasses Guy",
       "chardex.c4.desc":
         "A bit clumsy in the cold. Kotatsu, heat packs, and a warm cup are his allies.",
+      "chardex.c5.name": "The Guy Who Enjoys All of Winter",
+      "chardex.c5.desc":
+        "Snow, a kotatsu, and hot pot. He enjoys every bit of winter. Coming soon.",
       "sns.title": "Follow along",
       "sns.desc": "New packs, process notes, and behind-the-scenes",
       "sns.x": "Follow on X",
@@ -294,12 +356,12 @@
       "contact.submit": "Send",
       "contact.or": "or",
       "share.title": "Share with friends",
-      "share.desc": "Share a little winter warmth.",
+      "share.desc": "Share the new winter pack while it's still on the way.",
       "share.x": "Share on X",
       "share.copy": "Copy link",
       "share.copied": "Link copied",
       "share.tweet":
-        "Winter moments in one tap — Sawayaka Glasses Guy on LINE. Try them in the chat preview!",
+        "Snow, kotatsu, and hot pot — a new LINE sticker pack, coming soon. Try it in the chat preview!",
       "footer.copy": "© 2026 zeronicle",
       "footer.note": "A promotional portfolio site for LINE stickers.",
       "contact.mailSubject": "[Zeronicle Studio] Work inquiry",
@@ -308,7 +370,7 @@
   };
 
   let lang = localStorage.getItem("zeronicle-lang") || "ja";
-  let activeSet = "megane";
+  let activeSet = FEATURED_SET_ID;
   let chatInitialized = false;
 
   const stickerGrid = document.getElementById("sticker-grid");
@@ -365,18 +427,38 @@
     applyI18n();
   }
 
+  function setStoreCta(el, set, buyLabelKey) {
+    if (!el || !set) return;
+
+    if (set.comingSoon) {
+      el.removeAttribute("href");
+      el.removeAttribute("target");
+      el.removeAttribute("rel");
+      el.setAttribute("aria-disabled", "true");
+      el.classList.add("is-soon");
+      el.setAttribute("data-i18n", "stickers.comingSoon");
+      el.textContent = t("stickers.comingSoon");
+      return;
+    }
+
+    el.classList.remove("is-soon");
+    el.removeAttribute("aria-disabled");
+    el.href = set.storeUrl[lang] || set.storeUrl.ja;
+    el.target = "_blank";
+    el.rel = "noopener noreferrer";
+    el.setAttribute("data-i18n", buyLabelKey);
+    el.textContent = t(buyLabelKey);
+  }
+
   function syncHeroStoreUrl() {
     const heroCta = document.querySelector(".hero-actions .cta-primary");
-    if (!heroCta) return;
-    // ヒーローCTA = 代表セット（さわやか眼鏡くん）
-    const urls = STICKER_SETS.megane.storeUrl;
-    heroCta.href = urls[lang] || urls.ja;
+    // ヒーローCTA = 代表セット（申請中の冬満喫する男。発売後は storeUrl を足す）
+    setStoreCta(heroCta, STICKER_SETS[FEATURED_SET_ID], "hero.cta");
   }
 
   function updateBuyLink() {
     const set = STICKER_SETS[activeSet];
-    if (!set || !setBuyLink) return;
-    setBuyLink.href = set.storeUrl[lang] || set.storeUrl.ja;
+    setStoreCta(setBuyLink, set, "stickers.buy");
   }
 
   function updateSetBanner() {
@@ -440,7 +522,9 @@
     chatInitialized = false;
 
     if (withWelcome) {
-      appendFriendText(t("chat.welcome"));
+      const set = STICKER_SETS[activeSet];
+      const welcomeKey = (set && set.welcomeKey) || "chat.welcome";
+      appendFriendText(t(welcomeKey));
       chatInitialized = true;
     } else {
       const empty = document.createElement("p");
@@ -468,7 +552,9 @@
     if (empty) empty.remove();
 
     if (!chatInitialized) {
-      appendFriendText(t("chat.welcome"));
+      const set = STICKER_SETS[activeSet];
+      const welcomeKey = (set && set.welcomeKey) || "chat.welcome";
+      appendFriendText(t(welcomeKey));
       chatInitialized = true;
     }
 
@@ -601,8 +687,16 @@
   if (shareCopyBtn) shareCopyBtn.addEventListener("click", copyLink);
   if (contactForm) contactForm.addEventListener("submit", handleContactSubmit);
 
+  document.querySelectorAll(".cta-primary").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      if (el.classList.contains("is-soon") || el.getAttribute("aria-disabled") === "true") {
+        e.preventDefault();
+      }
+    });
+  });
+
   applyI18n();
-  setActiveSet("megane");
+  setActiveSet(FEATURED_SET_ID);
   resetChat(true);
   setupReveal();
 })();
