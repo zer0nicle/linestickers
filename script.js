@@ -17,12 +17,15 @@
 
   const STICKER_SETS = {
     fuyu: {
-      comingSoon: true,
       banner: "Created/05/main.png",
       tab: "Created/05/tab.png",
       titleKey: "stickers.set.fuyu",
       descKey: "stickers.set.fuyu.desc",
       welcomeKey: "chat.welcome.fuyu",
+      storeUrl: {
+        ja: "https://store.line.me/stickershop/product/38728384/ja",
+        en: "https://store.line.me/stickershop/product/38728384/en",
+      },
       stickers: [
         { id: "f01", img: "Created/05/01_snowboard_invite.png", label: { ja: "いこうぜ", en: "Let's go" } },
         { id: "f02", img: "Created/05/02_kotatsu_mikan.png", label: { ja: "こたつみかん", en: "Kotatsu mikan" } },
@@ -205,7 +208,7 @@
       "hero.brand": "ゼロニクルスタジオ",
       "hero.title": "雪も、こたつも、鍋も。ぜんぶ楽しむ冬。",
       "hero.lead":
-        "申請中の新作を、トーク画面で先に試せます。<br>発売まで、今しばらくお待ちください。",
+        "トーク画面で試してから、LINE STOREでゲット。<br>雪もこたつも鍋も、ぜんぶ楽しむ新作スタンプ発売中。",
       "hero.cta": "LINE STOREで見る",
       "hero.secondary": "スタンプを試す",
       "stickers.title": "スタンプを試してみよう",
@@ -221,7 +224,7 @@
       "stickers.set.megane.desc": "冬のあるあるをほっこり届ける、ちょっと不器用なメガネ男子。",
       "stickers.set.fuyu": "冬を満喫!雪もこたつも鍋もぜんぶ楽しむ男",
       "stickers.set.fuyu.short": "冬満喫する男",
-      "stickers.set.fuyu.desc": "雪もこたつも鍋も。冬を全力で楽しむ男。ただいま申請中。",
+      "stickers.set.fuyu.desc": "雪もこたつも鍋も。冬を全力で楽しむ男。",
       "stickers.buy": "購入する（LINE STOREへ）",
       "stickers.comingSoon": "申請中（Coming Soon）",
       "stickers.soonBadge": "申請中",
@@ -241,7 +244,7 @@
         "チャットでうまく言えない怒り、疲れ、涙。そんな本音を、ひと押しで届けたい。<br>ゼロニクルスタジオは、感情を誇張して笑いに変えるスタンプをつくっています。",
       "creator.bgTitle": "制作背景",
       "creator.bg":
-        "日常の「ムキーッ」から生まれた侍ガエルを皮切りに、燃え尽きサラリーマン、ぶち切れおじさん、冬の日常を届けるさわやか眼鏡くん、そして申請中の「冬を満喫!雪もこたつも鍋もぜんぶ楽しむ男」へとキャラクターを広げてきました。<br>見て笑えて、送って気持ちが晴れる。そんなスタンプを目指しています。",
+        "日常の「ムキーッ」から生まれた侍ガエルを皮切りに、燃え尽きサラリーマン、ぶち切れおじさん、冬の日常を届けるさわやか眼鏡くん、そして「冬を満喫!雪もこたつも鍋もぜんぶ楽しむ男」へとキャラクターを広げてきました。<br>見て笑えて、送って気持ちが晴れる。そんなスタンプを目指しています。",
       "chardex.title": "キャラクター図鑑",
       "chardex.c1.name": "侍ガエル",
       "chardex.c1.desc":
@@ -256,7 +259,7 @@
       "chardex.c4.desc":
         "寒がりで不器用。こたつとカイロと温かい一杯が味方。",
       "chardex.c5.name": "冬を満喫!雪もこたつも鍋もぜんぶ楽しむ男",
-      "chardex.c5.desc": "雪もこたつも鍋も。冬を全力で味わう男。ただいま申請中。",
+      "chardex.c5.desc": "雪もこたつも鍋も。冬を全力で味わう男。",
       "sns.title": "フォローしてね",
       "sns.desc": "新作スタンプや制作裏話を発信中",
       "sns.x": "X でフォロー",
@@ -275,7 +278,7 @@
       "share.copy": "リンクをコピー",
       "share.copied": "コピーしました",
       "share.tweet":
-        "雪もこたつも鍋もぜんぶ楽しむ男。申請中の新作をトーク画面で試せます。",
+        "雪もこたつも鍋もぜんぶ楽しむ男。新作スタンプ発売中。トーク画面で試せます。",
       "footer.copy": "© 2026 zeronicle",
       "footer.note": "本サイトはLINEスタンプのプロモーション用ポートフォリオです。",
       "contact.mailSubject": "【ゼロニクルスタジオ】お仕事のご相談",
@@ -290,7 +293,7 @@
       "hero.brand": "Zeronicle Studio",
       "hero.title": "Snow, kotatsu, and hot pot — enjoy all of winter.",
       "hero.lead":
-        "This pack is still in review.<br>Try it in the chat preview — on sale soon.",
+        "Try them in the chat preview, then get the pack on LINE STORE.<br>Snow, kotatsu, and hot pot — the new winter stickers are out.",
       "hero.cta": "View on LINE STORE",
       "hero.secondary": "Try stickers",
       "stickers.title": "Try the stickers",
@@ -306,7 +309,7 @@
       "stickers.set.megane.desc": "A slightly clumsy glasses guy, full of cozy winter moments.",
       "stickers.set.fuyu": "The Guy Who Enjoys All of Winter",
       "stickers.set.fuyu.short": "All-In Winter Guy",
-      "stickers.set.fuyu.desc": "Snow, a kotatsu, and hot pot. A guy who enjoys every bit of winter. Coming soon.",
+      "stickers.set.fuyu.desc": "Snow, a kotatsu, and hot pot. A guy who enjoys every bit of winter.",
       "stickers.buy": "Buy on LINE STORE",
       "stickers.comingSoon": "Coming Soon",
       "stickers.soonBadge": "SOON",
@@ -326,7 +329,7 @@
         "Anger, exhaustion, tears — feelings that are hard to type. Zeronicle Studio turns those oversized emotions into stickers you can laugh with and send in one tap.",
       "creator.bgTitle": "How it started",
       "creator.bg":
-        "It began with Samurai Frog — born from everyday “Mukii” moments — then grew into Burnout Guy, Rage Uncle, Sawayaka Glasses Guy, and the guy who enjoys all of winter (coming soon). Funny to look at, satisfying to send.",
+        "It began with Samurai Frog — born from everyday “Mukii” moments — then grew into Burnout Guy, Rage Uncle, Sawayaka Glasses Guy, and the guy who enjoys all of winter. Funny to look at, satisfying to send.",
       "chardex.title": "Character guide",
       "chardex.c1.name": "Samurai Frog",
       "chardex.c1.desc":
@@ -342,7 +345,7 @@
         "A bit clumsy in the cold. Kotatsu, heat packs, and a warm cup are his allies.",
       "chardex.c5.name": "The Guy Who Enjoys All of Winter",
       "chardex.c5.desc":
-        "Snow, a kotatsu, and hot pot. He enjoys every bit of winter. Coming soon.",
+        "Snow, a kotatsu, and hot pot. He enjoys every bit of winter.",
       "sns.title": "Follow along",
       "sns.desc": "New packs, process notes, and behind-the-scenes",
       "sns.x": "Follow on X",
@@ -356,12 +359,12 @@
       "contact.submit": "Send",
       "contact.or": "or",
       "share.title": "Share with friends",
-      "share.desc": "Share the new winter pack while it's still on the way.",
+      "share.desc": "Share this page and spread the new winter pack.",
       "share.x": "Share on X",
       "share.copy": "Copy link",
       "share.copied": "Link copied",
       "share.tweet":
-        "Snow, kotatsu, and hot pot — a new LINE sticker pack, coming soon. Try it in the chat preview!",
+        "Snow, kotatsu, and hot pot — a new LINE sticker pack is out. Try it in the chat preview!",
       "footer.copy": "© 2026 zeronicle",
       "footer.note": "A promotional portfolio site for LINE stickers.",
       "contact.mailSubject": "[Zeronicle Studio] Work inquiry",
@@ -452,7 +455,7 @@
 
   function syncHeroStoreUrl() {
     const heroCta = document.querySelector(".hero-actions .cta-primary");
-    // ヒーローCTA = 代表セット（申請中の冬満喫する男。発売後は storeUrl を足す）
+    // ヒーローCTA = 代表セット（冬満喫する男）
     setStoreCta(heroCta, STICKER_SETS[FEATURED_SET_ID], "hero.cta");
   }
 
