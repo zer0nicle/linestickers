@@ -226,8 +226,6 @@
       "stickers.set.fuyu.short": "冬満喫する男",
       "stickers.set.fuyu.desc": "雪もこたつも鍋も。冬を全力で楽しむ男。",
       "stickers.buy": "購入する（LINE STOREへ）",
-      "stickers.comingSoon": "申請中（Coming Soon）",
-      "stickers.soonBadge": "申請中",
       "chat.name": "友だち",
       "chat.status": "プレビュー中",
       "chat.clear": "クリア",
@@ -311,8 +309,6 @@
       "stickers.set.fuyu.short": "All-In Winter Guy",
       "stickers.set.fuyu.desc": "Snow, a kotatsu, and hot pot. A guy who enjoys every bit of winter.",
       "stickers.buy": "Buy on LINE STORE",
-      "stickers.comingSoon": "Coming Soon",
-      "stickers.soonBadge": "SOON",
       "chat.name": "Friend",
       "chat.status": "Preview",
       "chat.clear": "Clear",
@@ -439,8 +435,8 @@
       el.removeAttribute("rel");
       el.setAttribute("aria-disabled", "true");
       el.classList.add("is-soon");
-      el.setAttribute("data-i18n", "stickers.comingSoon");
-      el.textContent = t("stickers.comingSoon");
+      el.setAttribute("data-i18n", buyLabelKey);
+      el.textContent = t(buyLabelKey);
       return;
     }
 
